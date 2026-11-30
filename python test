@@ -1,0 +1,1775 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNSqOA7sMytwO5a15cvL/CL",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/harinisundar1102/python-Assement---1102/blob/main/python%20test\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "7NVflRS_tkah",
+        "outputId": "a469d5e3-3c16-4f8d-ec10-115c0109df9d"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "2\n",
+            "4\n",
+            "6\n",
+            "8\n",
+            "10\n",
+            "12\n",
+            "14\n",
+            "16\n",
+            "18\n",
+            "20\n",
+            "22\n",
+            "24\n",
+            "26\n",
+            "28\n",
+            "30\n",
+            "32\n",
+            "34\n",
+            "36\n",
+            "38\n",
+            "40\n",
+            "42\n",
+            "44\n",
+            "46\n",
+            "48\n",
+            "50\n"
+          ]
+        }
+      ],
+      "source": [
+        "for i in range(1,51):\n",
+        "  if i%2==0:\n",
+        "    print(i)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(1,51,2):\n",
+        "  print(i)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "dfavBVBIwrYa",
+        "outputId": "ae26d076-62a1-42c4-a38f-ab238410ddd9"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "3\n",
+            "5\n",
+            "7\n",
+            "9\n",
+            "11\n",
+            "13\n",
+            "15\n",
+            "17\n",
+            "19\n",
+            "21\n",
+            "23\n",
+            "25\n",
+            "27\n",
+            "29\n",
+            "31\n",
+            "33\n",
+            "35\n",
+            "37\n",
+            "39\n",
+            "41\n",
+            "43\n",
+            "45\n",
+            "47\n",
+            "49\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def evennumbers():\n",
+        "  for i in range(2,51,2):\n",
+        "    print(i)\n",
+        "\n",
+        "def Breakcontinue():\n",
+        "  for i in range(1,11):\n",
+        "    if i==3:\n",
+        "      continue\n",
+        "    elif i==8:\n",
+        "      break\n",
+        "      print(i)\n",
+        "\n",
+        "def LeapYear():\n",
+        "  year = int(input(\"Enter your year:\"))\n",
+        "  if year%100==0:\n",
+        "    if yaer%400==0 and year%4==0:\n",
+        "     print(\"Leap year\")\n",
+        "  else:\n",
+        "    print(\"Not a leap year\")\n",
+        "  else:\n",
+        "     if year%4==0\n",
+        "      print(\"Leap year\")\n",
+        "  else:\n",
+        "      print(\"Not a leap year\")\n",
+        "\n",
+        "LeapYear()\n",
+        "\n",
+        "\n",
+        "#BrearkContinue()\n",
+        "#even_number()\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 106
+        },
+        "id": "DqqaNbvSxfGs",
+        "outputId": "8a4bba72-4f9a-473b-c187-379db3142ddd"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "error",
+          "ename": "SyntaxError",
+          "evalue": "invalid syntax (2918049051.py, line 20)",
+          "traceback": [
+            "\u001b[0;36m  File \u001b[0;32m\"/tmp/ipykernel_3065/2918049051.py\"\u001b[0;36m, line \u001b[0;32m20\u001b[0m\n\u001b[0;31m    else:\u001b[0m\n\u001b[0m    ^\u001b[0m\n\u001b[0;31mSyntaxError\u001b[0m\u001b[0;31m:\u001b[0m invalid syntax\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def add(a,b):\n",
+        "  print(a+b)\n",
+        "\n",
+        "def inputvalue():\n",
+        "  num1 = int(input(\"Enter num1:\"))\n",
+        "  num2 = int(input(\"Enter num2:\"))\n",
+        "  add(num1,num2)\n",
+        "\n",
+        "inputvalue()\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "S_2qElKL200e",
+        "outputId": "34e268c9-47dd-4a2e-a487-c23d4270877b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter num1:10\n",
+            "Enter num2:11\n",
+            "21\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def add(a,b):\n",
+        "  print(a+b)\n",
+        "\n",
+        "def inputvalue():\n",
+        "  num1 = int(input(\"Enter num1:\"))\n",
+        "  num2 = int(input(\"Enter num2:\"))\n",
+        "  add(num1,num2)\n",
+        "def multAdd(*arrgs):\n",
+        "  print(sum(arrgs))\n",
+        "\n",
+        " #muladd(10,20,30,40,50)\n",
+        "\n",
+        "inputvalue()\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "t3ZfyQGS1qnE",
+        "outputId": "fb1d2f4d-6e9a-47ed-ebcc-ff7445a3acd9"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter num1:3\n",
+            "Enter num2:5\n",
+            "8\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        " Name = \"Harini\"\n",
+        " print(\"welcome\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UjKunPwC-NM8",
+        "outputId": "fbd0a879-2507-46a7-cf89-cb67f57d82c8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "welcome\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def add(a,b):\n",
+        " return a+b # return True or return false\n",
+        "\n",
+        "def inputvalue():\n",
+        "  num1 = int(input(\"Enter num1:\"))\n",
+        "  num2 = int(input(\"Enter num2:\"))\n",
+        "  result = add(b=num1,a=num2)\n",
+        "  print(result)\n",
+        "\n",
+        "def mulAdd(*arrgs):\n",
+        "  print(sum(arrgs))\n",
+        "\n",
+        "# mulAdd(10,20,30,40,50)\n",
+        "\n",
+        "inputvalue()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yjGmaNV9BGlr",
+        "outputId": "e56db7e0-c388-4a3a-a055-79fc5d742c58"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter num1:200\n",
+            "Enter num2:300\n",
+            "500\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Name = input(\"Enter your name: \")\n",
+        "print(\"Welcome\",Name)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "bR-8FdQo-2ic",
+        "outputId": "7a05bcc3-3745-4b0c-b131-40ba4758110c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: Harini\n",
+            "Welcome Harini\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def multiply(a,b):\n",
+        " return a*b # return True or return false\n",
+        "\n",
+        "def inputvalue():\n",
+        "  num1 = int(input(\"Enter num1:\"))\n",
+        "  num2 = int(input(\"Enter num2:\"))\n",
+        "  result = multiply(b=num1,a=num2)\n",
+        "  print(\"Multiplication =\" result)\n",
+        "\n",
+        "def mulmultiply(*arrgs):\n",
+        "  print(sum(arrgs))\n",
+        "\n",
+        "# mulmultiply(10,20,30,40,50)\n",
+        "\n",
+        "inputvalue()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 106
+        },
+        "id": "MlHC3VjfCxCD",
+        "outputId": "052bef40-f3c7-4629-d854-6cbee27ffecc"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "error",
+          "ename": "SyntaxError",
+          "evalue": "invalid syntax. Perhaps you forgot a comma? (22976464.py, line 8)",
+          "traceback": [
+            "\u001b[0;36m  File \u001b[0;32m\"/tmp/ipykernel_3065/22976464.py\"\u001b[0;36m, line \u001b[0;32m8\u001b[0m\n\u001b[0;31m    print(\"Multiplication =\" result)\u001b[0m\n\u001b[0m          ^\u001b[0m\n\u001b[0;31mSyntaxError\u001b[0m\u001b[0;31m:\u001b[0m invalid syntax. Perhaps you forgot a comma?\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = input(\"Enter your name\")\n",
+        " print(f\"welcome {name}\"\\n\\\"All the best!!!\\\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 106
+        },
+        "id": "Ur19fWjj-FWq",
+        "outputId": "a6e7ad65-bb9b-4ab0-a0c0-5d7f2eddfcb9"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "error",
+          "ename": "IndentationError",
+          "evalue": "unexpected indent (2406329071.py, line 2)",
+          "traceback": [
+            "\u001b[0;36m  File \u001b[0;32m\"/tmp/ipykernel_3065/2406329071.py\"\u001b[0;36m, line \u001b[0;32m2\u001b[0m\n\u001b[0;31m    print(f\"welcome {name}\"\\n\\\"All the best!!!\\\")\u001b[0m\n\u001b[0m    ^\u001b[0m\n\u001b[0;31mIndentationError\u001b[0m\u001b[0;31m:\u001b[0m unexpected indent\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "2UJfEwrlAncl"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter number1: \"))\n",
+        "b = int(input(\"Enter number2: \"))\n",
+        "print(a+b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4CA8ErmO_dln",
+        "outputId": "adb9d922-9b72-4b95-f5ce-a667fcbbadf6"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number1: 3\n",
+            "Enter number2: 3\n",
+            "6\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter number1: \"))\n",
+        "b = int(input(\"Enter number2: \"))\n",
+        "print(a-b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "EkJPhkGWEglX",
+        "outputId": "165b3c56-94f2-47d3-f36a-5908a930b9b7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number1: 3\n",
+            "Enter number2: 4\n",
+            "-1\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter number1: \"))\n",
+        "b = int(input(\"Enter number2: \"))\n",
+        "print(a*b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aHQeI51IE2cK",
+        "outputId": "99b577d9-99c8-4b03-9355-a0595d133912"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number1: 20\n",
+            "Enter number2: 30\n",
+            "600\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter number1: \"))\n",
+        "b = int(input(\"Enter number2: \"))\n",
+        "print(a/b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UZKLhAqaFBu9",
+        "outputId": "c7e7a794-8bb7-4748-f304-b1594368c44f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number1: 2\n",
+            "Enter number2: 3\n",
+            "0.6666666666666666\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter number1: \"))\n",
+        "b = int(input(\"Enter number2: \"))\n",
+        "print(a%b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zmwckB3WFKP_",
+        "outputId": "037194cf-45d0-4e3f-8eee-8bdf58fc2586"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number1: 30\n",
+            "Enter number2: 100\n",
+            "30\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter number1: \"))\n",
+        "b = int(input(\"Enter number2: \"))\n",
+        "print(a//b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QXp5fyB9FP1E",
+        "outputId": "ac6f8bea-0e3d-4b16-9e2f-795e9b9bfcc8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number1: 200\n",
+            "Enter number2: 20\n",
+            "10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter number1: \"))\n",
+        "b = int(input(\"Enter number2: \"))\n",
+        "print(a**b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "L8lo1ZUTFUrf",
+        "outputId": "bbcc250c-2b06-4a49-a16c-7e43dbab3f74"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number1: 20\n",
+            "Enter number2: 30\n",
+            "1073741824000000000000000000000000000000\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "boolvalue = True\n",
+        "type(boolvalue)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "iF0gxB_VFZed",
+        "outputId": "44590e2b-519b-4ec9-83d6-2d15f0c8a33f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "bool"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 16
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        " num1 = 3.3\n",
+        " num2 = 4\n",
+        " print(num1+num2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "OVRAOc0MHs8E",
+        "outputId": "09c8082a-418e-4867-a049-c7d1b436f17c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "7.3\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = input(\"Enter your name: \")\n",
+        "location = input(\"Enter your location: \")\n",
+        "print(\"I'm\",name,\"from\",location)\n",
+        "print(f'I\\'m {name} \\nFrom {location}' )\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ClElTdeALw4J",
+        "outputId": "4e318314-871f-42da-adf3-bce2dc51ab94"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: Harini\n",
+            "Enter your location: chennai\n",
+            "I'm Harini from chennai\n",
+            "I'm Harini \n",
+            "From chennai\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "browsing = int(input(\"Enter browsing data(MB):\"))\n",
+        "video = int(input(\"Enter video data(MB):\"))\n",
+        "online = int(input(\"Enter online data(MB):\"))\n",
+        "\n",
+        "total = browsing + video + online\n",
+        "\n",
+        "limit = 2000\n",
+        "remaining = limit - total\n",
+        "\n",
+        "print(\"Total data used:\",total,\"MB\")\n",
+        "print(\"Remaining Data:\",remaining,\"MB\")\n"
+      ],
+      "metadata": {
+        "id": "tO6iFeYNQ0wo",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "1f534286-6415-4c72-bbb5-218228170234"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter browsing data(MB):300\n",
+            "Enter video data(MB):800\n",
+            "Enter online data(MB):500\n",
+            "Total data used: 1600 MB\n",
+            "Remaining Data: 400 MB\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "amount = int(input(\"Enter shopping amount: \"))\n",
+        "member = input(\"Are you a member? (yes/no): \")\n",
+        "if amount >= 2000 and member == \"yes\":\n",
+        "    print(\"Eligible for 20% discount\")\n",
+        "else:\n",
+        "    print(\"Not eligible for discount\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Pl3CccLdOmQV",
+        "outputId": "04296fa4-62c7-4c14-8744-01f394c6b621"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter shopping amount: 2500\n",
+            "Are you a member? (yes/no): yes\n",
+            "Eligible for 20% discount\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "attendance = int(input(\"Enter attendance percentage: \"))\n",
+        "marks = int(input(\"Enter internal marks: \"))\n",
+        "\n",
+        "if attendance >= 75 and marks >= 40:\n",
+        "    print(\"Eligible for examination\")\n",
+        "else:\n",
+        "    print(\"Not eligible for examination\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1mswjBE6SHoO",
+        "outputId": "32d59e3d-a2d2-43ab-f7fd-db0033708c63"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter attendance percentage: 80\n",
+            "Enter internal marks: 45\n",
+            "Eligible for examination\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = \"Harini\"\n",
+        "age = 20\n",
+        "print(\"My name is %s and I,m %d year old\"%(name,age))\n",
+        "print(\"My name is {} and I'm {} year old\", format(name,age))\n",
+        "print(\"My name is {0} and I'm {1} year old\",format(name,age))\n",
+        "print(\"My name is {name} and I'm {} year old\",format(name,age))\n",
+        "print(\"My name is {0} and I'm {1} year old\",format(name,age))\n"
+      ],
+      "metadata": {
+        "id": "c1Dz_n0Yd3Gt"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "subject = \"python fullstack\"\n",
+        "print(subject[10])\n",
+        "print(subject[-1])\n",
+        "print(subject[0:6])\n",
+        "print(subject[7:16])\n",
+        "print(subject[:6])\n",
+        "print(subject[::2])\n",
+        "print(subject[::-1])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "AWvkO5wsgHR4",
+        "outputId": "ed4071f7-c82c-4197-928c-cb0ba47c500f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "l\n",
+            "k\n",
+            "python\n",
+            "fullstack\n",
+            "python\n",
+            "pto ultc\n",
+            "kcatslluf nohtyp\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "subject = \"python fullstack\"\n",
+        "#print(subject[10])\n",
+        "#print(subject[-1])\n",
+        "#print(subject[0:6])\n",
+        "#print(subject[7:16])\n",
+        "#print(subject[:6])\n",
+        "#print(subject[::2])\n",
+        "#print(subject[::-1])\n",
+        "#for char in subject:\n",
+        "# print(char)\n",
+        "print(len(subject))\n",
+        "print(subject[15])\n",
+        "print(subject[14])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "hL9-wpmojz91",
+        "outputId": "a0d459c0-b72e-4cf7-fbd7-3573b7f9be5b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "16\n",
+            "k\n",
+            "c\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "subject = \"python fullstack is a easy one\"\n",
+        "#print(subject[10])\n",
+        "#print(subject[-1])\n",
+        "#print(subject[0:6])\n",
+        "#print(subject[7:16])\n",
+        "#print(subject[:6])\n",
+        "#print(subject[::2])\n",
+        "#print(subject[::-1])\n",
+        "#for char in subject:\n",
+        "# print(char)\n",
+        "print(len(subject))\n",
+        "print(subject.count(\"e\"))\n",
+        "print(subject.find(\"e\"))\n",
+        "print(subject.title())\n",
+        "print(subject.upper())\n",
+        "print(subject.lower())\n",
+        "print(subject.split(\"e\"))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "IopkN4kFuaey",
+        "outputId": "a7e387f7-fc33-4b24-889e-bacd9f2cf520"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "30\n",
+            "2\n",
+            "22\n",
+            "Python Fullstack Is A Easy One\n",
+            "PYTHON FULLSTACK IS A EASY ONE\n",
+            "python fullstack is a easy one\n",
+            "['python fullstack is a ', 'asy on', '']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "word = input(\"Enter your word\")\n",
+        "if word == word[::-1]:\n",
+        "  print(\"it is a palindrome\")\n",
+        "else:\n",
+        "  print(\"It's Not a palindrome\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "iUn5Dbfnfi8T",
+        "outputId": "6a6a4e67-2152-443b-e061-003bc48d9d2b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your wordwordletter\n",
+            "It's Not a palindrome\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "word = input(\"Enter your word\")\n",
+        "reverse = \"\"\n",
+        "for char in range(len(word)-1,-1,-1):\n",
+        "  reverse += word[char]\n",
+        "if word == reverse:\n",
+        "  print(\"it's a pallindrome\")\n",
+        "else:\n",
+        "  print(\"it's not a pallindrome\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DzeX5WQFlMNK",
+        "outputId": "36032a06-507e-4de2-8914-9de0aed49c31"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your wordmadam\n",
+            "it's a pallindrome\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "subject = \"python fullstack is a easy one\"\n",
+        "if 'j' in subject:\n",
+        " for i in subject:\n",
+        "  if i==\"e\":\n",
+        "    print(\"dad\")\n",
+        "else:\n",
+        "  print(\"j is not found\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jzSmvJEJnH3h",
+        "outputId": "9bb92fe9-b792-4aec-8325-ae0c74761f93"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "j is not found\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "string = \"python is very easy, python is powerful\"\n",
+        "string = string.lower()\n",
+        "words = string.split()\n",
+        "for singleword in words:\n",
+        "  print(singleword, \"e\", word.count(singleword))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BLxHWq1iyqhH",
+        "outputId": "dcd35c61-921e-4072-d1ee-a31de9a8db46"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "python e 0\n",
+            "is e 0\n",
+            "very e 0\n",
+            "easy, e 0\n",
+            "python e 0\n",
+            "is e 0\n",
+            "powerful e 0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Names = [\"Harini\",\"Roshini\",\"Sundar\",\"Latha\"]\n",
+        "print(Names[0])\n",
+        "print(len(Names))\n",
+        "Names[0] = \"Kishore\"\n",
+        "print(Names)\n",
+        "\n",
+        "Numbers = [1,2,3,4,5,6]\n",
+        "print(Numbers)\n",
+        "\n",
+        "Emp = [\"Harini\",40,000, True]\n",
+        "print(Emp)\n",
+        "\n",
+        "Emps = [[\"Harini\",40,000, True],[\"Kishore\",35,000, False]]\n",
+        "print(Emps[0][3])\n",
+        "\n",
+        "print(Names[-1])\n",
+        "print(Names[:3])\n",
+        "print(Names[::4])\n",
+        "print(Names[::-1])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8VwLvkFswqO9",
+        "outputId": "2344374e-2ce2-41b4-f92d-7c966581bf93"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Harini\n",
+            "4\n",
+            "['Kishore', 'Roshini', 'Sundar', 'Latha']\n",
+            "[1, 2, 3, 4, 5, 6]\n",
+            "['Harini', 40, 0, True]\n",
+            "True\n",
+            "Latha\n",
+            "['Kishore', 'Roshini', 'Sundar']\n",
+            "['Kishore']\n",
+            "['Latha', 'Sundar', 'Roshini', 'Kishore']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Names = [\"Harini\",\"Roshini\",\"Sundar\",\"Latha\"]\n",
+        "Names.append(\"Kishore\")\n",
+        "print(Names)\n",
+        "Names.extend([\"Kishore\",\"Arun\"])\n",
+        "print(Names)\n",
+        "Names.insert(3,\"Test\")\n",
+        "print(Names)\n",
+        "Names.remove(\"Harini\")\n",
+        "print(Names)\n",
+        "Names.pop()\n",
+        "Names.pop(0)\n",
+        "print(Names)\n",
+        "print(Names.index(\"Kishore\"))\n",
+        "Names.sort()\n",
+        "print(Names)\n",
+        "Names.reverse()\n",
+        "Names.clear()\n",
+        "print(Names)\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "njZODp6F5jdS",
+        "outputId": "0211269b-7ba7-4c26-b14a-39fdb98d612f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['Harini', 'Roshini', 'Sundar', 'Latha', 'Kishore']\n",
+            "['Harini', 'Roshini', 'Sundar', 'Latha', 'Kishore', 'Kishore', 'Arun']\n",
+            "['Harini', 'Roshini', 'Sundar', 'Test', 'Latha', 'Kishore', 'Kishore', 'Arun']\n",
+            "['Roshini', 'Sundar', 'Test', 'Latha', 'Kishore', 'Kishore', 'Arun']\n",
+            "['Sundar', 'Test', 'Latha', 'Kishore', 'Kishore']\n",
+            "3\n",
+            "['Kishore', 'Kishore', 'Latha', 'Sundar', 'Test']\n",
+            "[]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Names = [\"Harini\",\"Ram\",\"Roshini\",\"Sundar\",\"Latha\",\"Ram\"]\n",
+        "for name in Names:\n",
+        "  print(name,'=',Names.count(name))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "VQr3wTKL_HAZ",
+        "outputId": "3ff34145-5ba9-47d8-a57d-ffe8b2ac7f9b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Harini = 1\n",
+            "Ram = 2\n",
+            "Roshini = 1\n",
+            "Sundar = 1\n",
+            "Latha = 1\n",
+            "Ram = 2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Numbers = [2,4,6,8,9,7,5,3]\n",
+        "for i in Number:\n",
+        "  print(i*i)\n",
+        "\n",
+        "result = [i*i in Number ]\n",
+        "print(result)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "dTfkBv8u98US",
+        "outputId": "94d6b0f1-a9d6-43b4-8904-da90de6a04f1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "4\n",
+            "9\n",
+            "16\n",
+            "25\n",
+            "36\n",
+            "[False]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Names = (\"Harini\",\"Roshini\",\"Sundar\",\"Latha\")\n",
+        "type(Names)\n",
+        "\n",
+        "test = (\"demo \")*4\n",
+        "print(test)\n",
+        "\n",
+        "print(\"Harini\" in Names)\n",
+        "\n",
+        "for name in Names:\n",
+        "  print(Names)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "h5d3E96bB3uA",
+        "outputId": "8b7f5f86-0220-4df0-ee43-8fdc01a0b368"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "demo demo demo demo \n",
+            "True\n",
+            "('Harini', 'Roshini', 'Sundar', 'Latha')\n",
+            "('Harini', 'Roshini', 'Sundar', 'Latha')\n",
+            "('Harini', 'Roshini', 'Sundar', 'Latha')\n",
+            "('Harini', 'Roshini', 'Sundar', 'Latha')\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Tuple to List\n",
+        "Names = (\"Harini\",\"Roshini\",\"Sundar\",\"Latha\")\n",
+        "\n",
+        "NameList = list(Names)\n",
+        "type(NameList)\n",
+        "Name\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Sqsf-okdDRdp",
+        "outputId": "f76d628e-91db-4642-9a79-db622bbe0e75"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "list"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 42
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Marks = (45,56,78,90,56)\n",
+        "\n",
+        "print(sum(Marks))\n",
+        "print(max(Marks))\n",
+        "print(min(Marks))\n",
+        "newtuple = sorted(Marks)\n",
+        "print(newtuple.count(90))\n",
+        "print(newtuple)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "a8l_FaLWEosh",
+        "outputId": "fb7c7625-cb07-4bc5-ad7a-b649fdd63083"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "325\n",
+            "90\n",
+            "45\n",
+            "1\n",
+            "[45, 56, 56, 78, 90]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = [10,20,30,40]\n",
+        "a.remove(20)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "id": "Xoqax4JXKQfC",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "578947cf-7af6-4ae3-e687-5466fb4aad55"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[10, 30, 40]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = (10,20,30,40)\n",
+        "print(a[1:3])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "TTBxxC72xGTK",
+        "outputId": "ef5cf972-81cf-4d53-81e0-04130ed155d4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "(20, 30)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = [5,10,15,20,25]\n",
+        "print(len(a))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "wW3RWPoDxUYP",
+        "outputId": "1358833a-b105-4744-f588-5c0814fd5e70"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = (10,20,30,40)\n",
+        "print(len(a))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "IeW1Q7Ikx2vV",
+        "outputId": "2acfe746-e833-4f61-bb72-751ae67bbb2e"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=[5,10,15,20]\n",
+        "print(sum(a))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "MB9enQgZyasg",
+        "outputId": "637050e1-3d96-4ad2-c2ab-cef32f517f63"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "50\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num = [1,2,3,4,5]\n",
+        "num.append(6)\n",
+        "print(num)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BBH2-249z-cR",
+        "outputId": "133dbc7d-3663-4ddf-fe77-19278f51ad20"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1, 2, 3, 4, 5, 6]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = [1,2,3,4]\n",
+        "b = (1,2,3,4)\n",
+        "print(a)\n",
+        "print(b)\n",
+        "print(len(a))\n",
+        "print(len(b))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "92jFE-PQ04Xx",
+        "outputId": "c22fb16a-0ad4-4382-86b6-0fc35dc534b4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1, 2, 3, 4]\n",
+            "(1, 2, 3, 4)\n",
+            "4\n",
+            "4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = [10,20,30,1,6]\n",
+        "print(sum(a))\n",
+        "\n",
+        "b = (10,20,30,1,6)\n",
+        "print(sum(b))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Zu9MAtzi1zob",
+        "outputId": "f4a72468-1d5d-4b10-cdf3-76a07499e6f0"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "67\n",
+            "67\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = [10,20,30,1,6]\n",
+        "print(max(a))\n",
+        "\n",
+        "b = (10,20,30,1,6)\n",
+        "print(max(b))\n",
+        "\n",
+        "\n",
+        "a = [10,20,30,1,6]\n",
+        "print(min(a))\n",
+        "\n",
+        "b = (10,20,30,1,6)\n",
+        "print(min(b))\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "G5c99jx52XUF",
+        "outputId": "aafbc76f-76f3-4777-dd62-834665e97b96"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "30\n",
+            "30\n",
+            "1\n",
+            "1\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = [10,20,30,40]\n",
+        "print(30 in a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rzSAVEVd3KuJ",
+        "outputId": "0256f2cc-58d1-477b-c1af-37091548f97f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "mark1 = 50\n",
+        "mark2 = 20\n",
+        "mark3 = 50\n",
+        "mark4 = 30\n",
+        "mark5 = 60\n",
+        "marks=[mark1,mark2,mark3,mark4,mark5]\n",
+        "print(marks)\n",
+        "marks.append(70)\n",
+        "print(marks)\n",
+        "marks.insert(1,(10))\n",
+        "print(marks)\n",
+        "marks.remove(50)\n",
+        "print(marks)\n",
+        "print(max(marks))\n",
+        "print(min(marks))\n",
+        "\n",
+        "total=sum(marks)\n",
+        "print(total)\n",
+        "\n",
+        "average = total/len(marks)\n",
+        "print(average)\n",
+        "marks.sort()\n",
+        "print(marks)\n",
+        "\n",
+        "count = 0\n",
+        "\n",
+        "for mark in marks:\n",
+        " if mark > 75:\n",
+        "  count = count + 1\n",
+        "\n",
+        " for mark in marks:\n",
+        "  if mark >= 50:\n",
+        "   print(mark)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "v1cRdM8K3bYH",
+        "outputId": "a79fce93-2952-44ac-b89a-d44d40004909"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[50, 20, 50, 30, 60]\n",
+            "[50, 20, 50, 30, 60, 70]\n",
+            "[50, 10, 20, 50, 30, 60, 70]\n",
+            "[10, 20, 50, 30, 60, 70]\n",
+            "70\n",
+            "10\n",
+            "240\n",
+            "40.0\n",
+            "[10, 20, 30, 50, 60, 70]\n",
+            "50\n",
+            "60\n",
+            "70\n",
+            "50\n",
+            "60\n",
+            "70\n",
+            "50\n",
+            "60\n",
+            "70\n",
+            "50\n",
+            "60\n",
+            "70\n",
+            "50\n",
+            "60\n",
+            "70\n",
+            "50\n",
+            "60\n",
+            "70\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "product = (\"Laptop\",\"Moblie\",\"Mouse\",\"Keyboard\",\"Headphone\")\n",
+        "print(product)\n",
+        "print(product[0])\n",
+        "print(product[-1])\n",
+        "print(product[:3])\n",
+        "print(\"Moblie in your product\")\n",
+        "print(product.count(\"Laptop\"))\n",
+        "print(product.index(\"Mouse\"))\n",
+        "\n",
+        "new_product = (\"Table\", \"Charger\")\n",
+        "all_product = new_product + product\n",
+        "print(all_product)\n",
+        "print(product*2)\n",
+        "\n",
+        "products = (\"Laptop\", \"Mobile\", \"Mouse\", \"Keyboard\", \"Headphone\")\n",
+        "\n",
+        "for item in products:\n",
+        "    print(item)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Y0b43fCUE0S4",
+        "outputId": "102091d8-2d5d-4796-cd84-bea7ad2fd096"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "('Laptop', 'Moblie', 'Mouse', 'Keyboard', 'Headphone')\n",
+            "Laptop\n",
+            "Headphone\n",
+            "('Laptop', 'Moblie', 'Mouse')\n",
+            "Moblie in your product\n",
+            "1\n",
+            "2\n",
+            "('Table', 'Charger', 'Laptop', 'Moblie', 'Mouse', 'Keyboard', 'Headphone')\n",
+            "('Laptop', 'Moblie', 'Mouse', 'Keyboard', 'Headphone', 'Laptop', 'Moblie', 'Mouse', 'Keyboard', 'Headphone')\n",
+            "Laptop\n",
+            "Mobile\n",
+            "Mouse\n",
+            "Keyboard\n",
+            "Headphone\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = input(\"Enter your name: \")\n",
+        "\n",
+        "print(name.upper())\n",
+        "print(name.lower())\n",
+        "print(name.title())"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "LmGm4qXbUcr5",
+        "outputId": "ca55ba23-db40-4278-b166-c1ca9abf2117"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: Harini Kishore\n",
+            "HARINI KISHORE\n",
+            "harini kishore\n",
+            "Harini Kishore\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "numbers = np.array([90,70,61,10,20,30,40,50])\n",
+        "print(numbers[2])\n",
+        "print(np.sum(numbers))\n",
+        "print(np.mean(numbers))\n",
+        "print(np.max(numbers))\n",
+        "print(np.min(numbers))\n",
+        "print(np.sort(numbers))\n",
+        "print(np.unique(numbers))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "PAgq_KXgWJWF",
+        "outputId": "600d0f49-6870-4734-9a95-a0e9ba8db27f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "61\n",
+            "371\n",
+            "46.375\n",
+            "90\n",
+            "10\n",
+            "[10 20 30 40 50 61 70 90]\n",
+            "[10 20 30 40 50 61 70 90]\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
