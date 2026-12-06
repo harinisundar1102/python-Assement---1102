@@ -1,0 +1,31 @@
+import threading
+import time
+
+def studying():
+    for i in range(3):
+        print("Studying Python")
+        time.sleep(1)
+
+def exercising():
+    for i in range(3):
+        print("Doing Exercise")
+        time.sleep(1)
+
+def playing():
+    for i in range(3):
+        print("Playing Games")
+        time.sleep(1)
+
+t1 = threading.Thread(target=studying)
+t2 = threading.Thread(target=exercising)
+t3 = threading.Thread(target=playing)
+
+t1.start()
+t2.start()
+t3.start()
+
+t1.join()
+t2.join()
+t3.join()
+
+print("All tasks completed")
