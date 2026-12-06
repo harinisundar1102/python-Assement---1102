@@ -1,0 +1,32 @@
+
+import threading
+import time
+
+def download_file1():
+    print("Downloading File 1...")
+    time.sleep(2)
+    print("File 1 Downloaded")
+
+def download_file2():
+    print("Downloading File 2...")
+    time.sleep(3)
+    print("File 2 Downloaded")
+
+def download_file3():
+    print("Downloading File 3...")
+    time.sleep(1)
+    print("File 3 Downloaded")
+
+t1 = threading.Thread(target=download_file1)
+t2 = threading.Thread(target=download_file2)
+t3 = threading.Thread(target=download_file3)
+
+t1.start()
+t2.start()
+t3.start()
+
+t1.join()
+t2.join()
+t3.join()
+
+print("All files downloaded successfully")
