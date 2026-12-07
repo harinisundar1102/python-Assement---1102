@@ -1,0 +1,27 @@
+for i in range(1,51):
+  if i % 2 == 0:
+   print(i)
+
+for i in range(1,31):
+  if i % 3 == 0:
+    continue
+    print(i)
+
+num = int(input("Enter a number"))
+
+for i in range(1, num + 1):
+  if i == 15:
+    break
+  print(i)
+
+
+for i in range(1, 11):
+    num = int(input("Enter a number: "))
+
+    if num == 0:
+        print("Loop stopped")
+        break
+    elif num > 0:
+        print("Positive number")
+    else:
+        print("Negative number")
