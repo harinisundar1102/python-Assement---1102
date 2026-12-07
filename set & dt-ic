@@ -1,0 +1,26 @@
+employee = {"id": 101,"name": "Harini","age": 21,"department": "IT",
+            "salary": 25000}
+
+print("Employee Details:", employee)
+print("Name:", employee["name"])
+print("Salary:", employee["salary"])
+
+employee["experience"] = "2 years"
+print("After adding experience:", employee)
+
+employee["salary"] = 30000
+print("Updated salary:", employee["salary"])
+employee.pop("age")
+print("After removing age:", employee)
+
+print("Keys:", employee.keys())
+
+print("Values:", employee.values())
+
+for key, value in employee.items():
+    print(key, ":", value)
+
+if "department" in employee:
+    print("Department key exists")
+else:
+    print("Department key does not exist")
