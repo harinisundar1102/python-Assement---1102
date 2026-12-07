@@ -1,4 +1,15 @@
+import mysql.connector
 
+con = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password="Harini@123",
+    database="EmployeeDB"
+)
+
+cur = con.cursor()
+
+print("MySQL Connected Successfully!")
 employees = []
 
 def add_employee():
