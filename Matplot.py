@@ -23,7 +23,6 @@ plt.grid(axis='y')
 
 plt.show()
 
-# 3. Identify Highest Sales
 highest_sales = max(sales)
 highest_month = months[sales.index(highest_sales)]
 
